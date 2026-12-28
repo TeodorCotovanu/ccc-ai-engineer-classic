@@ -6,6 +6,8 @@
 | Country (Romania) | **3rd** |
 | World | **9th** |
 
+**An AI contest workflow that ranked 9th in the world.** Claude Code agents download, solve, check and submit each level. Levels 1 to 5 took about 9 minutes. Built by [Teodor Cotovanu](https://theosux.github.io/).
+
 This repo is our setup for the 42nd Cloudflight Coding Contest (CCC) Classic, held on 23 October 2026. We competed as team **Krateo**.
 
 AI tools were allowed, so we went all in. Instead of only practising algorithms, we spent two weeks building a Claude Code workflow that does the boring parts for us: downloading a level, reading the statement, running the solver, checking the output and submitting it. On contest day our job was mostly to think about the problem and make good decisions.
